@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eatcheeseburger.com/sitemap.xml
